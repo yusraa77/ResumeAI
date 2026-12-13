@@ -1,0 +1,83 @@
+{
+    "skills_database": [
+        "Python",
+        "Machine Learning",
+        "Data Analysis",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "SQL",
+        "Deep Learning",
+        "Data Visualization",
+        "Java",
+        "Excel",
+        "NLP",
+        "Power BI",
+        "HTML",
+        "Problem Solving",
+        "Data Structures",
+        "Cryptography",
+        "Time Management",
+        "Analytical Thinking",
+        "Attention to Detail",
+        "Networking",
+        "Systems",
+        "Microsoft Office",
+        "Arrays",
+        "Trees",
+        "AES",
+        "RSA",
+        "Hashing",
+        "Word",
+        "PowerPoint",
+        "Data Entry",
+        "Programming",
+        "Cybersecurity",
+        "TensorFlow",
+        "PyTorch",
+        "Data Science",
+        "Neural Networks"
+    ],
+    "skill_aliases": {
+        "Python": [
+            "Python Programming"
+        ],
+        "Excel": [
+            "MS Excel",
+            "Microsoft Excel"
+        ],
+        "Power BI": [
+            "PowerBI",
+            "Power BI Dashboards"
+        ],
+        "Data Analysis": [
+            "Data Analytics"
+        ],
+        "Machine Learning": [
+            "ML"
+        ],
+        "Java": [
+            "Java Programming"
+        ],
+        "HTML": [
+            "HTML5"
+        ],
+        "SQL": [
+            "Structured Query Language"
+        ],
+        "NLP": [
+            "Natural Language Processing"
+        ]
+    },
+    "recommendations": {
+        "Data Visualization": "Improve data visualization and dashboard design skills using Power BI.",
+        "Deep Learning": "Study deep learning and build neural network models.",
+        "Machine Learning": "Practice machine learning algorithms using Scikit-learn.",
+        "NLP": "Learn text processing and NLP using spaCy and Transformers.",
+        "SQL": "Practice SQL queries, data filtering, joins, and database operations.",
+        "Data Science": "Learn data science concepts, statistics, and data analysis using Python.",
+        "Neural Networks": "Study neural network architectures and their applications.",
+        "PyTorch": "Practice building and training deep learning models using PyTorch.",
+        "TensorFlow": "Learn to build and train neural networks using TensorFlow."
+    }
+}
