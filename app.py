@@ -18,7 +18,7 @@ from reportlab.platypus import (
     Table, TableStyle, Image, HRFlowable,
     PageBreak, KeepTogether
 )
-
+from pathlib import Path
 # =====================================
 # PAGE CONFIGURATION
 # =====================================
@@ -92,7 +92,9 @@ p, label {
 # LOAD SKILLS DATABASE
 # =====================================
 
-with open("/content/app/skills_config.json", "r") as file:
+config_path = Path(__file__).resolve().parent / "skills_config.json"
+
+with open(config_path, "r", encoding="utf-8") as file:
     config = json.load(file)
 
 skills_database = config["skills_database"]
