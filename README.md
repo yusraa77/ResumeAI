@@ -77,6 +77,23 @@ The application will open in your browser.
 
 The goal of ResumeAI is to make resume evaluation easier and help job seekers understand how their skills align with job opportunities. It provides a clear overview of skill gaps and actionable recommendations for career improvement.
 
+## 🖥️ Application Screenshots
+
+### 1. ResumeAI Home
+![ResumeAI Home](01-resumeai-home.png)
+
+### 2. Resume Upload & Job Description
+![Resume Upload](02-resume-upload-and-job-description.png)
+
+### 3. Resume Analysis Results
+![Analysis Results](03-resume-analysis-results.png)
+
+### 4. Skills Analytics Dashboard
+![Skills Analytics](04-skills-analytics-dashboard.png)
+
+### 5. Analysis Summary & PDF Report
+![PDF Report](05-analysis-summary-and-pdf-download.png)
+
 ## 👩‍💻 Developer
 
 **Yusraa Alahmari**
